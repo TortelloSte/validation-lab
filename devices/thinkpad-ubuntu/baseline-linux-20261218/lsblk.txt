@@ -1,0 +1,48 @@
+NAME                          SIZE TYPE  FSTYPE      MODEL
+loop0                        61.3M loop  squashfs    
+loop1                           4K loop  squashfs    
+loop2                       188.9M loop  squashfs    
+loop3                       575.5M loop  squashfs    
+loop4                        63.8M loop  squashfs    
+loop5                          74M loop  squashfs    
+loop6                        66.8M loop  squashfs    
+loop7                        66.8M loop  squashfs    
+loop8                        60.7M loop  squashfs    
+loop9                        50.7M loop  squashfs    
+loop10                         20M loop  squashfs    
+loop11                       14.4M loop  squashfs    
+loop12                       12.8M loop  squashfs    
+loop13                      274.2M loop  squashfs    
+loop14                      260.3M loop  squashfs    
+loop15                       16.5M loop  squashfs    
+loop16                      531.5M loop  squashfs    
+loop17                      614.5M loop  squashfs    
+loop18                      473.1M loop  squashfs    
+loop19                      473.1M loop  squashfs    
+loop20                      274.7M loop  squashfs    
+loop21                       91.7M loop  squashfs    
+loop22                       21.7M loop  squashfs    
+loop23                       21.7M loop  squashfs    
+loop24                        1.5M loop  squashfs    
+loop25                        1.5M loop  squashfs    
+loop26                       18.8M loop  squashfs    
+loop27                      242.1M loop  squashfs    
+loop28                       13.4M loop  squashfs    
+loop29                        402M loop  squashfs    
+loop30                      205.2M loop  squashfs    
+loop31                      111.8M loop  squashfs    
+loop32                       18.8M loop  squashfs    
+loop33                       14.5M loop  squashfs    
+loop34                       11.8M loop  squashfs    
+loop35                       50.1M loop  squashfs    
+loop36                        828K loop  squashfs    
+loop37                      277.1M loop  squashfs    
+loop38                      270.9M loop  squashfs    
+sda                         465.7G disk              Extreme 55AE
+└─sda1                      465.7G part  exfat       
+nvme0n1                     476.9G disk              KBG6AZNV512G LA KIOXIA
+├─nvme0n1p1                     1G part  vfat        
+├─nvme0n1p2                     2G part  ext4        
+└─nvme0n1p3                 473.9G part  crypto_LUKS 
+  └─dm_crypt-0              473.9G crypt LVM2_member 
+    └─ubuntu--vg-ubuntu--lv 473.9G lvm   ext4        

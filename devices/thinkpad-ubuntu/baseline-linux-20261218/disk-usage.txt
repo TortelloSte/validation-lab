@@ -1,0 +1,6 @@
+Filesystem                        Type      Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv ext4      466G   51G  392G  12% /
+efivarfs                          efivarfs  248K   99K  145K  41% /sys/firmware/efi/efivars
+/dev/nvme0n1p2                    ext4      2.0G   77M  1.8G   5% /boot
+/dev/nvme0n1p1                    vfat      1.1G  6.4M  1.1G   1% /boot/efi
+/dev/sda1                         exfat     466G  158G  309G  34% /run/media/<user>/Extreme SSD

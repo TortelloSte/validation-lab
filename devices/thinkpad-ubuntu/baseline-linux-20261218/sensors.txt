@@ -1,0 +1,69 @@
+thinkpad-isa-0000
+Adapter: ISA adapter
+fan1:        1988 RPM
+fan2:        1988 RPM
+CPU:          +61.0°C  
+GPU:              N/A  
+temp3:        +61.0°C  
+temp4:         +0.0°C  
+temp5:            N/A  
+temp6:        +61.0°C  
+temp7:        +61.0°C  
+temp8:            N/A  
+pwm1:            128%
+
+amdgpu-pci-c400
+Adapter: PCI adapter
+vddgfx:        1.28 V  
+vddnb:       848.00 mV 
+edge:         +48.0°C  
+PPT:          20.01 W  (avg =  15.42 W)
+sclk:         800 MHz 
+
+ucsi_source_psy_USBC000:002-isa-0000
+Adapter: ISA adapter
+in0:           5.00 V  (min =  +5.00 V, max =  +5.00 V)
+curr1:         3.00 A  (max =  +3.00 A)
+
+spd5118-i2c-2-51
+Adapter: SMBus PIIX4 adapter port 0 at 0b00
+temp1:        +45.8°C  (low  =  +0.0°C, high = +55.0°C)
+                       (crit low =  +0.0°C, crit = +85.0°C)
+
+nvme-pci-0300
+Adapter: PCI adapter
+Composite:    +39.9°C  (low  = -20.1°C, high = +82.8°C)
+                       (crit = +84.8°C)
+Sensor 1:     +39.9°C  (low  = -273.1°C, high = +65261.8°C)
+
+acpitz-acpi-0
+Adapter: ACPI interface
+temp1:        +61.0°C  
+
+spd5118-i2c-2-50
+Adapter: SMBus PIIX4 adapter port 0 at 0b00
+temp1:        +41.5°C  (low  =  +0.0°C, high = +55.0°C)
+                       (crit low =  +0.0°C, crit = +85.0°C)
+
+k10temp-pci-00c3
+Adapter: PCI adapter
+Tctl:         +60.0°C  
+
+ath11k_hwmon-pci-0200
+Adapter: PCI adapter
+temp1:        +49.0°C  
+
+ucsi_source_psy_USBC000:001-isa-0000
+Adapter: ISA adapter
+in0:          20.00 V  (min =  +5.00 V, max = +20.00 V)
+curr1:         3.00 A  (max =  +3.00 A)
+
+BAT0-acpi-0
+Adapter: ACPI interface
+in0:          16.36 V  
+power1:       28.45 W  
+
+acpi_fan-isa-0000
+Adapter: ISA adapter
+fan1:           0 RPM
+

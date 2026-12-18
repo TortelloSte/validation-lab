@@ -12,7 +12,7 @@ The goal is simple: take compact hardware, run reproducible baseline tests, docu
 
 ## Quick start
 
-`scan.ps1` and `baseline-test.sh` are read-only. `stress.ps1` puts the machine under heavy load but changes no settings.
+`scan.ps1` and `baseline-test.sh` are read-only. `stress.ps1` and `stress.sh` put the machine under heavy load but change no settings.
 
 **Windows** (PowerShell 5.1+) - scans the machine and writes `scan.json` plus a `report.md` with findings and suggested fixes:
 
@@ -30,7 +30,15 @@ powershell -ExecutionPolicy Bypass -File .\scripts\stress.ps1
 
 Save your work first. Use `-Minutes 5` for a shorter run or `-Target Cpu` / `-Target Gpu` for one component. GPU load needs an NVIDIA GPU and stops automatically at 90 C (`-MaxGpuTemp`). CPU temperature is not measured.
 
-**Linux** - collects a raw baseline as text files (no automated findings yet):
+**Linux stress test** - 30 s idle, 5 minutes of CPU load on all threads, 60 s cooldown, sampled every second. Writes `samples.csv` and a `report.md` with temperature, clock, package power, fan speed and a throttling finding. Needs no root and no extra packages:
+
+```bash
+bash scripts/stress.sh -m 5
+```
+
+Save your work first. Use `-m` for the load minutes and `-t` for the abort temperature (default 100 C). Run it on AC power for comparable results.
+
+**Linux baseline** - collects a raw baseline as text files (no automated findings yet):
 
 ```bash
 bash scripts/baseline-test.sh
